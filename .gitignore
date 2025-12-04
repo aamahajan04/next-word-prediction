@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Model files (very large)
+*.h5
+*.tflite
+
+# Training artifacts
+saved_models/
+
+# Jupyter leftovers
+.ipynb_checkpoints/
+
+# Environment variables
+.env
